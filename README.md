@@ -1,22 +1,29 @@
-# ARADHY CONVENT PUBLIC SCHOOL website
+# ARADHY CONVENT PUBLIC SCHOOL Website
 
-A static, responsive, multi-page school website inspired by the uploaded MergeSMP reference site's dark glass UI: near-black background, blue/cyan accents, blurred ambient lighting, translucent cards, sticky navigation and Chakra Petch / Manrope / Russo One typography.
+A static, multi-page website styled using the supplied MergeSMP reference design language: near-black background, blue/cyan accents, glass surfaces, sticky navigation and the Russo One / Chakra Petch / Manrope font pairing. School content has been adapted for an educational institution.
 
-## Edit school information
-Open `js/config.js`. It contains the school name, board, leadership, student count, address, phone numbers, fees, classes, facilities, features, FAQs, announcements, email and social links. Save the file and refresh the website. All pages read from this single configuration.
+## Edit school details
+Open `js/config.js`. The website reads the school name, board, leadership, address, phone numbers, student count, fees, classes, facilities, features, FAQs, announcements, email and social links from this file. Save and refresh the page after editing.
 
-- To change the logo, replace `assets/logo.svg` and update `logo` in config if the path changes.
-- Student count is currently `0`.
-- Fees only show the supplied figures: Pre-Nursery ₹800 and maximum listed fee ₹2,200 (Class XII). No payment frequency or other fee amounts are assumed.
-- The contact form intentionally does not pretend to send messages. Set a valid `email` in config to make it open the visitor's default email app. Without that setting it explains that email is not configured; phone links remain available.
-- The address map button opens a Google Maps search for the configured address.
+The contact form intentionally does not pretend to submit to a server. Add a valid school email to `email` in `js/config.js`; the form will then open the visitor's default email application using a `mailto:` link. If no email is configured, the form explains that and displays the school phone numbers.
 
-## GitHub Pages deployment
+## Run locally
+Open `index.html` in a browser. All page links and assets use relative paths; no build step, Node.js, database or paid hosting is required.
+
+## Publish with GitHub Pages
 1. Extract the ZIP.
-2. Upload the *contents* of the `ARADHY-SCHOOL` folder to the root of your GitHub repository (so `index.html` is at repository root).
-3. Commit to the `main` branch.
-4. Open **Settings → Pages**.
-5. Under **Build and deployment**, choose **Deploy from a branch**, select `main` and `/(root)`, then save.
-6. Wait for the Pages deployment to finish and open the published site.
+2. Upload the contents of this folder (not an extra enclosing folder) to the root of your GitHub repository.
+3. Open **Settings → Pages**.
+4. Under **Build and deployment**, choose **Deploy from a branch**.
+5. Select branch `main` and folder `/(root)`, then Save.
 
-No Node.js, build step, database, or backend is required. Google Fonts are loaded from Google Fonts; system fallbacks are included.
+## Project structure
+- `index.html`, `about.html`, `features.html`, `academics.html`, `facilities.html`, `fees.html`, `faq.html`, `contact.html`
+- `404.html` and `.nojekyll`
+- `css/style.css` shared responsive design system
+- `js/config.js` editable school configuration
+- `js/main.js` shared page renderer and interactions
+- `assets/logo.svg`, `assets/favicon.svg` custom AN monogram
+
+## Important accuracy note
+The displayed fees, class list, facilities, leadership and contact information are only those provided for this project. The website does not claim unprovided affiliations, achievements, exam results, policies or admission availability. Confirm official details with the school before publishing.
